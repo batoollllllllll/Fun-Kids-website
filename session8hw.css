@@ -1,0 +1,116 @@
+header {
+  position: fixed;
+  background-image: linear-gradient(
+    to right,
+    red,
+    orange,
+    yellow,
+    rgb(30, 232, 30),
+    cyan,
+    blue,
+    violet
+  );
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+  width: 1480px;
+  padding: 05px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ha {
+  color: chartreuse;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  background-image: url(play.jpg);
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.shh {
+  background-image: linear-gradient(
+    to right,
+    rgb(244, 244, 244, 0.7),
+    rgb(255, 255, 255, 0.2)
+  );
+  padding: 30px;
+  box-shadow: 0px 5px 25px black;
+  border-radius: 50px;
+  text-shadow: 5px 4px 4px rgb(0, 0, 0);
+}
+
+.logo {
+  font-size: 25px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+nav a {
+  padding-left: 10px;
+  color: white;
+}
+
+section {
+  padding: 100px 200px;
+}
+
+#stories {
+  background-image: linear-gradient(rgba(151, 151, 151, 0.3), white);
+  padding: 5%;
+  border-radius: 50px;
+}
+
+#games {
+  background-image: linear-gradient(chartreuse, yellow);
+  padding: 40px;
+  border-radius: 40px;
+  width: 950px;
+  margin-left: 250px;
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+#contacts {
+  background-color: rgb(227, 251, 111);
+  padding: 1%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+#playbutton {
+  background-color: coral;
+  padding: 10px;
+}
+
+.gamesdiv {
+  display: flex;
+  justify-content: space-between;
+}
+
+.games h1 {
+  text-align: center;
+}
+
+.button {
+  background-color: rgb(225, 255, 0);
+  padding: 10px;
+  border-radius: 40px;
+  box-shadow: 0px 5px 25px rgb(0, 0, 0, 0.5);
+  transition: 0.5s;
+}
+
+.button:hover {
+  background-color: rgb(193, 255, 7);
+  border-radius: 50px;
+  transform: scale(1.2, 1.2);
+}
+
+.games .button{
+    margin-left: 40px;
+}
