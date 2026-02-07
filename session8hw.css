@@ -24,7 +24,7 @@ header {
   font-family:
     "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
     "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
-  background-image: url(play.jpg);
+  background-image: url(https://media.istockphoto.com/id/991816670/photo/happy-kids-playing-in-ball-pit.jpg?s=612x612&w=0&k=20&c=L72_URZEuuBg1hzO_VhegzDOXGEHn1cvl5X8J7tFWWk=);
   background-attachment: fixed;
   background-size: cover;
 }
@@ -111,6 +111,6 @@ section {
   transform: scale(1.2, 1.2);
 }
 
-.games .button{
-    margin-left: 40px;
+.games .button {
+  margin-left: 40px;
 }
